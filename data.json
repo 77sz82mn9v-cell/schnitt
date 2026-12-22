@@ -1,0 +1,204 @@
+{
+ "pieces": [
+  {
+   "id": "einkaufstasche",
+   "nr": 1,
+   "section": "archiv",
+   "kind": "Tasche",
+   "title": "Einkaufstasche",
+   "date": "2026-12-13",
+   "summary": "Nessel-Tasche mit 10 cm breitem Boden und langen Henkeln für die Schulter.",
+   "facts": [
+    "Fertig 38 × 42 cm, Boden 38 × 10 cm",
+    "Henkel 65 cm lang, 3 cm breit",
+    "Stoff: Nessel, ca. 180 g/m², 1 m",
+    "Nahtzugaben sind schon drin"
+   ],
+   "fit": "Ohne Körpermaße · Größe selbst gewählt",
+   "image": "img/einkaufstasche.jpg",
+   "imageNote": "Illustration",
+   "files": [
+    {
+     "label": "Schnittmuster A4",
+     "note": "PDF · 13 Seiten mit Nähanleitung",
+     "src": "files/einkaufstasche/Einkaufstasche_A4.pdf",
+     "name": "Einkaufstasche_A4.pdf"
+    },
+    {
+     "label": "Erklärbild: Wo ist der Boden?",
+     "note": "PNG",
+     "src": "files/einkaufstasche/Einkaufstasche_Wo_ist_der_Boden.png",
+     "name": "Einkaufstasche_Wo_ist_der_Boden.png"
+    }
+   ],
+   "material": [
+    {
+     "id": "papier",
+     "group": "Für den Papierschnitt",
+     "text": "Drucker und 10 Blatt A4",
+     "note": "Seite 1 zum Testen, dann die Seiten 5 bis 13. Immer in Originalgröße (100 %)."
+    },
+    {
+     "id": "kleber",
+     "group": "Für den Papierschnitt",
+     "text": "Klebestift oder Klebeband"
+    },
+    {
+     "id": "papierschere",
+     "group": "Für den Papierschnitt",
+     "text": "Papierschere",
+     "note": "Nicht die Stoffschere nehmen: Papier macht sie stumpf."
+    },
+    {
+     "id": "nessel",
+     "group": "Stoff und Garn",
+     "text": "Nessel, mittelschwer (ca. 180 g/m²), 1 m",
+     "note": "150–160 cm breit. Vorher bei 40–60 °C waschen, er läuft 6–10 % ein."
+    },
+    {
+     "id": "garn",
+     "group": "Stoff und Garn",
+     "text": "Nähgarn Allesnäher (Polyester), Natur/Ecru, 1 Rolle",
+     "note": "Für die Overlock hat der Kurs meist eigenes Garn."
+    },
+    {
+     "id": "nadel",
+     "group": "Stoff und Garn",
+     "text": "Nähmaschinennadel Universal, Stärke 90",
+     "note": "Für die dicken Stellen an den Henkeln."
+    },
+    {
+     "id": "stoffschere",
+     "group": "Werkzeug",
+     "text": "Stoffschere"
+    },
+    {
+     "id": "kreide",
+     "group": "Werkzeug",
+     "text": "Kreide oder Trickmarker"
+    },
+    {
+     "id": "stecknadeln",
+     "group": "Werkzeug",
+     "text": "Stecknadeln oder Stoffclips"
+    },
+    {
+     "id": "massband",
+     "group": "Werkzeug",
+     "text": "Maßband"
+    },
+    {
+     "id": "lineal",
+     "group": "Werkzeug",
+     "text": "Langes Lineal"
+    },
+    {
+     "id": "buegeleisen",
+     "group": "Werkzeug",
+     "text": "Bügeleisen"
+    }
+   ]
+  },
+  {
+   "id": "testdruck",
+   "nr": 0,
+   "section": "werkzeug",
+   "kind": "Werkzeug",
+   "title": "Testdruck",
+   "summary": "Zum Prüfen von Drucker und Kleben, bevor du einen echten Schnitt druckst. Das Quadrat muss genau 10 × 10 cm messen.",
+   "fit": "Nicht zum Nähen, nur zum Testen",
+   "files": [
+    {
+     "label": "Testdruck A4",
+     "note": "PDF · 5 Seiten",
+     "src": "files/testdruck/Testdruck_A4.pdf",
+     "name": "Testdruck_A4.pdf"
+    }
+   ]
+  }
+ ],
+ "wissen": [
+  {
+   "id": "seiten-kleben",
+   "nr": 1,
+   "title": "Seiten zusammenkleben",
+   "short": "Kleben",
+   "text": "Drucker drucken nicht bis an den Rand, darum hat jedes Blatt einen Rahmen. Hier siehst du, welche Ränder du abschneidest und wie die Blätter überlappen.",
+   "image": "wissen/Wissen_Seiten_kleben.png",
+   "name": "Wissen_Seiten_kleben.png"
+  },
+  {
+   "id": "ausschneiden",
+   "nr": 2,
+   "title": "Ausschneiden und Stoffbruch",
+   "short": "Ausschneiden",
+   "text": "Papier: an der roten Linie schneiden, auch an der Stoffbruchkante, aber nie an der gestrichelten Nahtlinie. Stoff: doppelt legen und an der Faltkante nicht schneiden. Aufgeklappt ist das Teil ganz.",
+   "image": "wissen/Wissen_Ausschneiden_und_Stoffbruch.png",
+   "name": "Wissen_Ausschneiden_und_Stoffbruch.png"
+  },
+  {
+   "id": "fadenlauf",
+   "nr": 3,
+   "title": "Fadenlauf",
+   "short": "Fadenlauf",
+   "text": "Der Pfeil zeigt, wie das Teil auf dem Stoff liegt: immer parallel zur Webkante. Er wird nicht geschnitten und nicht genäht.",
+   "image": "wissen/Wissen_Fadenlauf.png",
+   "name": "Wissen_Fadenlauf.png"
+  },
+  {
+   "id": "passzeichen",
+   "nr": 4,
+   "title": "Passzeichen",
+   "short": "Passzeichen",
+   "text": "Treffpunkte fürs Zusammennähen. Entweder höchstens 0,5 cm einschneiden oder mit Kreide markieren, nie bis zur Naht.",
+   "image": "wissen/Wissen_Passzeichen.png",
+   "name": "Wissen_Passzeichen.png"
+  },
+  {
+   "id": "saumecke",
+   "nr": 5,
+   "title": "Gespiegelte Saumecke",
+   "short": "Saumecke",
+   "text": "Beispiel Hosenbein, das nach unten enger wird: Die Spitze sorgt dafür, dass der hochgeklappte Saum genau an die Seitennaht passt.",
+   "image": "wissen/Wissen_Gespiegelte_Saumecke.png",
+   "name": "Wissen_Gespiegelte_Saumecke.png"
+  },
+  {
+   "id": "stoffbruch",
+   "nr": 6,
+   "title": "Stoffbruch: Es geht nichts verloren",
+   "short": "Stoffbruch",
+   "text": "Am Bruch wird weder geschnitten noch genäht, der Stoff ist nur gefaltet. Ein halbes Teil auf doppeltem Stoff ergibt ein ganzes Teil.",
+   "image": "wissen/Wissen_Stoffbruch.png",
+   "name": "Wissen_Stoffbruch.png"
+  },
+  {
+   "id": "aermel",
+   "nr": 7,
+   "title": "Ärmel zuschneiden",
+   "short": "Ärmel",
+   "text": "Auf doppelten Stoff, aber weg vom Bruch. Ein Schnitt durch beide Lagen gibt zwei Ärmel, spiegelverkehrt: einen für links, einen für rechts.",
+   "image": "wissen/Wissen_Aermel.png",
+   "name": "Wissen_Aermel.png"
+  },
+  {
+   "id": "buendchen",
+   "nr": 8,
+   "title": "Bündchen",
+   "short": "Bündchen",
+   "text": "Sehr dehnbarer Rippenstrick, der als Streifen an Kanten genäht wird, zum Beispiel am Hals oder an den Ärmeln. Er ist kürzer als die Kante und wird beim Nähen gedehnt.",
+   "image": "wissen/Wissen_Buendchen.png",
+   "name": "Wissen_Buendchen.png"
+  },
+  {
+   "id": "overlock",
+   "nr": 9,
+   "title": "Overlock: Geht Maß verloren?",
+   "short": "Overlock",
+   "text": "Nein. Das Messer schneidet nur von der Nahtzugabe ab. Entscheidend ist, wo die Nadel näht.",
+   "image": "wissen/Wissen_Overlock.png",
+   "name": "Wissen_Overlock.png"
+  }
+ ],
+ "masse": []
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCHNITT · Schnittmuster-Archiv</title>
+<meta name="description" content="Privates Schnittmuster-Archiv im Stil eines Modemagazins: Schnitte ansehen und herunterladen, Nähstatus, Material, Wissen und Maße.">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e0f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SCHNITT">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="install" class="install band" hidden><div class="wrap">
+  <p><b>Als App installieren:</b> In Safari auf Teilen tippen (je nach iPhone erst auf „…“), dann „Zum Home-Bildschirm“.</p>
+  <button type="button" id="installx" aria-label="Hinweis ausblenden"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11M15.5 4.5l-11 11" stroke="currentColor" stroke-width="1.7"/></svg></button>
+</div></div>
+
+<header class="band"><div class="wrap">
+  <div class="mast">
+    <h1 class="logo">SCHNITT</h1>
+    <p class="strip"><span>Schnittmuster-Archiv</span><span id="count"></span></p>
+  </div>
+  <nav class="bar" aria-label="Navigation">
+    <a class="back" href="#"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Alle Teile</a>
+    <span class="mini" aria-hidden="true">SCHNITT</span>
+  </nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <div id="state" class="state">Archiv wird geladen …</div>
+  <section id="toc" class="toc" hidden>
+    <div class="tochead">
+      <h2 class="toch">Inhalt</h2>
+      <label class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6L17.5 17.5" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">Teile und Wissen durchsuchen</span><input id="q" type="search" placeholder="Suchen" autocomplete="off" enterkeyhint="search"></label>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Filter"></div>
+    <div id="rows" class="rows"></div>
+    <div id="found" hidden></div>
+  </section>
+  <section id="extras" class="extras" hidden></section>
+  <div id="page"></div>
+</div></main>
+
+<section id="tools" class="tools band" hidden><div class="wrap" id="toollist"></div></section>
+
+<footer class="band"><div class="wrap">
+  <p><b>Neue Schnitte</b> bestellst du im Chat bei Claude. Sie erscheinen hier, sobald Claude sie eingetragen hat.</p>
+  <p><b>Erst ansehen, dann laden:</b> Gefällt dir eine Datei nicht, sag es Claude im Chat. Die neue Fassung ersetzt sie hier, die alte bleibt unter „Frühere Fassungen“.</p>
+  <p><b>Nur auf diesem Gerät gespeichert:</b> Nähstatus, Material-Haken und eigene Fotos („Bild ändern“). Die App funktioniert auch ohne Internet.</p>
+</div></footer>
+
+<div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-labelledby="vtitle" hidden>
+  <div class="vbar">
+    <button class="vbtn" id="vclose" type="button" aria-label="Schließen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11M15.5 4.5l-11 11" stroke="currentColor" stroke-width="1.7"/></svg></button>
+    <div class="vt"><b id="vtitle"></b><small id="vsub"></small></div>
+    <button class="vbtn" id="vzoom" type="button" aria-label="Vergrößern" aria-pressed="false"></button>
+  </div>
+  <div class="vbody" id="vbody"></div>
+  <div class="vfoot"><button class="vbtn main" id="vdl" type="button"></button></div>
+</div>
+
+<input type="file" id="pick" accept="image/*" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
