@@ -95,6 +95,9 @@ Bei neuen Titelbildern gilt dasselbe: neuer Dateiname statt Überschreiben.
 
 ### Technik-Hinweise
 
+- **Updates kommen ohne Neuinstallieren:** Neue Inhalte erscheinen beim Öffnen oder Zurückwechseln. Neue App-Funktionen erscheinen, wenn die App einmal ganz geschlossen und neu geöffnet wird.
+- **Gespeichertes nie umbenennen:** Der `localStorage`-Schlüssel `schnitt.progress.v1` (Nähstatus und Haken), die IndexedDB `schnitt` mit dem Speicher `photos` (eigene Fotos) und die `id`s von Teilen und Material-Punkten müssen gleich bleiben. Sonst sind Haken und Fotos nach einem Update weg.
+- Icon und Name übernimmt das iPhone nur beim Hinzufügen zum Home-Bildschirm. Wer sie ändert, muss das vorher sagen: Für das neue Icon muss die App neu hinzugefügt werden, und beim Löschen können die Daten auf dem Gerät verloren gehen.
 - Wenn sich etwas in `lib/`, `fonts/` oder `icons/` ändert, in `sw.js` die Nummer in `SHELL_CACHE` hochzählen.
 - `index.html`, `app.css`, `app.js` und `data.json` holt die App immer zuerst aus dem Netz. Änderungen daran brauchen keine neue Nummer.
 - Lokal testen mit einem beliebigen statischen Server, der das Repo unter `/schnitt/` ausliefert. Der Offline-Speicher läuft nur unter `https` oder `localhost`.

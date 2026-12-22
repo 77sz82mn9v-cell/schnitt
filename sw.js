@@ -1,5 +1,6 @@
 // SCHNITT · Offline-Speicher
-// App-Dateien: zuerst aus dem Netz (damit Änderungen sofort da sind), offline aus dem Speicher.
+// App-Dateien: zuerst aus dem Netz, am Browser-Zwischenspeicher vorbei (damit Änderungen nach dem
+// nächsten Öffnen da sind), offline aus dem Speicher.
 // Schnitte, Bilder, Schriften, PDF-Ansicht: einmal laden, dann aus dem Speicher (Pfade ändern sich nie).
 // Wenn sich lib/, fonts/ oder icons/ ändern: SHELL_CACHE hochzählen.
 const SHELL_CACHE = 'schnitt-shell-v1';
@@ -46,7 +47,8 @@ async function cacheFirst(req, url) {
 
 async function networkFirst(req) {
   const c = await caches.open(SHELL_CACHE);
-  const net = fetch(req).then(res => {
+  // no-cache: beim Server nachfragen, ob es eine neue Fassung gibt (sonst bis zu 10 Minuten alter Stand)
+  const net = fetch(req.url, {cache: 'no-cache', credentials: 'same-origin'}).then(res => {
     if (res.ok) c.put(req, res.clone()).catch(() => {});
     return res;
   });
