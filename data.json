@@ -29,6 +29,12 @@
      "note": "PNG",
      "src": "files/einkaufstasche/Einkaufstasche_Wo_ist_der_Boden.png",
      "name": "Einkaufstasche_Wo_ist_der_Boden.png"
+    },
+    {
+     "label": "Erklärbild: Bodenecken nähen",
+     "note": "PNG · Schritt 4, Schritt für Schritt",
+     "src": "files/einkaufstasche/Einkaufstasche_Bodenecken_naehen.png",
+     "name": "Einkaufstasche_Bodenecken_naehen.png"
     }
    ],
    "material": [
@@ -198,6 +204,15 @@
    "text": "Nein. Das Messer schneidet nur von der Nahtzugabe ab. Entscheidend ist, wo die Nadel näht.",
    "image": "wissen/Wissen_Overlock.png",
    "name": "Wissen_Overlock.png"
+  },
+  {
+   "id": "bodenecken",
+   "nr": 10,
+   "title": "Bodenecken nähen",
+   "short": "Bodenecken",
+   "text": "Ecke auseinanderziehen, Seitennaht auf die Bruchkante legen, 1 cm daneben quer nähen. So bekommt eine Tasche einen Boden.",
+   "image": "wissen/Wissen_Bodenecken.png",
+   "name": "Wissen_Bodenecken.png"
   }
  ],
  "masse": []
